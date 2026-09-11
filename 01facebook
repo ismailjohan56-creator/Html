@@ -1,0 +1,15 @@
+
+    "data":[
+        {
+            "title": "DANA",
+            "detail": [
+                "Select payment via DANA.",
+		"Input your Registered Phone Number.",
+                "You will be redirect to Halaman Pembayaran DANA.",
+		"Sign in using your account.",
+		"Make sure your account's Saldo is sufficient.",
+		"Click Pay, Bayar, or Confirm.",
+		"Your payment was successful! You will direct to the result page."
+            ]
+        }
+    ]
